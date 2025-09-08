@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>For My Beloved ❤️</title>
+  <style>
+    body {
+      background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+      font-family: 'Segoe Script', cursive;
+      text-align: center;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+    }
+
+    h1 {
+      font-size: 2.5rem;
+      color: white;
+      text-shadow: 0 0 10px #ff006e, 0 0 20px #ff006e;
+      animation: glow 2s infinite alternate;
+    }
+
+    @keyframes glow {
+      from { text-shadow: 0 0 10px #ff4d6d, 0 0 20px #ff4d6d; }
+      to { text-shadow: 0 0 20px #ff006e, 0 0 40px #ff006e; }
+    }
+
+    input {
+      padding: 12px;
+      border-radius: 25px;
+      border: none;
+      width: 250px;
+      text-align: center;
+      font-size: 1.2rem;
+      outline: none;
+      margin-top: 20px;
+      box-shadow: 0 0 10px #ff6b81;
+    }
+
+    button {
+      margin-top: 15px;
+      padding: 12px 25px;
+      border-radius: 25px;
+      border: none;
+      background: #ff006e;
+      color: white;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: 0.3s;
+      box-shadow: 0 0 10px #ff006e, 0 0 20px #ff006e;
+    }
+
+    button:hover {
+      background: #ff3366;
+      transform: scale(1.1);
+    }
+  </style>
+</head>
+<body>
+  <h1>Enter Your Beautiful Name ❤️</h1>
+  <input type="text" id="nameInput" placeholder="Type here...">
+  <br>
+  <button onclick="redirectToLetter()">Confirm 💌</button>
+
+  <script>
+    function redirectToLetter() {
+      let name = document.getElementById("nameInput").value.trim();
+      if(name !== ""){
+        // Redirect with name in URL
+        window.location.href = "letter.html?name=" + encodeURIComponent(name);
+      } else {
+        alert("Please enter a name 🌸");
+      }
+    }
+  </script>
+</body>
+</html>
